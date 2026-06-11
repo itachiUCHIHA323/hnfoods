@@ -363,3 +363,7 @@ a { color: var(--gold); }
   html { scroll-behavior: auto; }
   .reveal-up, .reveal-left, .reveal-right { opacity: 1; transform: none; }
 }
+.instagram-count::after {
+  content: "K+";
+  display: inline-block;
+}
